@@ -4681,8 +4681,10 @@ html[data-theme=light] body::after { background:url("https://cdn.jsdelivr.net/gh
 /* HEADER — la bannière sur toute la largeur, la navbar en bas comme avant.
    Le moodboard reste dans le code mais est caché ici : le JS le recopie dans les
    en-têtes de catégories (photos qui s'éclairent au survol) et dans le fond de page.
-   La copie en fond de page (derrière les forums) est retirée à la demande de la fonda. */
-.page-header-backdrop { display:none; }
+   Les copies en fond de page (derrière les forums) et dans les bandeaux de catégories
+   sont retirées à la demande de la fonda : le moodboard n'apparaît plus nulle part. */
+.page-header-backdrop,
+.rose-category-head > .header-window-scene { display:none; }
 html:is([data-theme=dark],[data-theme=light]) #roses-header.society-header,
 #roses-header.society-header { height:auto; min-height:0; padding:0; }
 #roses-header > .header-window-scene { display:none; }
